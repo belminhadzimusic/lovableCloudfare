@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Prerender QA Demo (Cloudflare Pages)</title>
+  <meta name="description" content="Tiny SPA that renders content after JavaScript runs — for verifying Prerender on Cloudflare Pages." />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <h1>Prerender QA Demo (Cloudflare Pages)</h1>
+    <nav>
+      <a href="/" data-link>Home</a>
+      <a href="/about" data-link>About</a>
+      <a href="/posts" data-link>Posts (API)</a>
+    </nav>
+  </header>
+
+  <main id="app">
+    <p>Loading… (Content will appear after JS executes)</p>
+  </main>
+
+  <footer>
+    <small>Built for testing Prerender integration on Cloudflare Pages</small>
+  </footer>
+
+  <script src="/app.js" defer></script>
+</body>
+</html>
